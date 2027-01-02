@@ -1,0 +1,11 @@
+{
+ "version": "0.9.7",
+ "size": 116380328,
+ "sha256": "05e2c70a1436611fa6a6577c0c28f3733429290c27509c5921db47c9175d8e5b",
+ "parts": [
+  "part-0.9.7-1.bin",
+  "part-0.9.7-2.bin",
+  "part-0.9.7-3.bin"
+ ],
+ "sig": "YbtULdRJ0AvdMuqyvrCe0b6LQ2fbhpv1I1f_LmAbGMB6C8zG6bA4s-hN1VGh3ldA11uBjs_8nB215cCAQmSWBg"
+}

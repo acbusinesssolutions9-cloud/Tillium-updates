@@ -1,0 +1,1 @@
+{"name": "Tillium key maker", "short_name": "Key maker", "start_url": "./", "display": "standalone", "background_color": "#071648", "theme_color": "#071648", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
